@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Education</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1E3A8A;
+            --accent: #2563EB;
+            --background: #FFFFFF;
+            --section-bg: #F3F4F6;
+            --text: #111827;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--background);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+        }
+
+
+      
+        .mobile-toggle {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--primary);
+        }
+
+        h1 {
+            color: var(--primary);
+            text-align: center;
+            font-size: 40px;
+            margin-top: 30px;
+        }
+
+        h2 {
+            color: var(--accent);
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 18px;
+        }
+
+        ul {
+            list-style-type: square;
+            margin-left: 20px;
+        }
+
+        .section {
+            background-color: var(--section-bg);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px auto;
+            max-width: 800px;
+        }
+
+        /* Responsive Navigation */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                gap: 10px;
+                background-color: var(--section-bg);
+                position: absolute;
+                top: 60px;
+                right: 0;
+                width: 200px;
+                padding: 10px;
+                border-radius: 5px;
+            }
+
+            .nav-menu.show {
+                display: flex;
+            }
+
+            .mobile-toggle {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="navigation">
+        <p class="nav-logo">Brian Muturi</p>
+        <div class="navbar">
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="childhood.html">Childhood</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="future.html">Future</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="mobile-toggle" id="menuicon">
+            <i class="fas fa-bars"></i>
+        </div>
+    </section>
+
+    <div class="section">
+        <h1>My Education</h1>
+        <p>Here’s an overview of my academic journey, achievements, and activities that shaped my learning.</p>
+    </div>
+
+    <div class="section">
+        <h2>Academic Achievements</h2>
+        <ul>
+            <li>Graduated top of my class in high school.</li>
+            <li>Received awards for excellence in Computer Studies and Mathematics.</li>
+            <li>Successfully completed programming and web development courses online.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Extracurricular Activities</h2>
+        <ul>
+            <li>Member of the school coding club, participating in competitions and projects.</li>
+            <li>Volunteered in community tech workshops to teach basic computer skills.</li>
+            <li>Active participant in debate and science clubs.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Notable Learning Experiences</h2>
+        <ul>
+            <li>Completed a personal project building a small website using HTML, CSS, and JavaScript.</li>
+            <li>Attended online courses and workshops to enhance programming and problem-solving skills.</li>
+            <li>Collaborated on team projects that improved communication and teamwork skills.</li>
+        </ul>
+    </div>
+    <script>
+        const menuIcon = document.getElementById('menuicon');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuIcon.addEventListener('click', () => {
+            navMenu.classList.toggle('show');
+        });
+    </script>
+
+</body>
+
+</html>

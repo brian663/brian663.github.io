@@ -1,0 +1,150 @@
+
+:root {
+    --primary: #1E3A8A;
+    --accent: #2563EB;
+    --background: #FFFFFF;
+    --section-bg: #F3F4F6;
+    --text: #111827;
+
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2 {
+    color: var(--primary);
+}
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+
+.contacts-container {
+    width: 100%;
+}
+
+.hero-section {
+    width: 100%;
+    text-align: center;
+    background-color: var(--section-bg);
+    padding: 60px 25px;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 18px;
+}
+
+
+.contacts-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    padding: 50px 25px;
+}
+
+
+.contact-info {
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-info h2 {
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--accent);
+}
+
+
+.contact-form {
+    background-color: var(--section-bg);
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form h2 {
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form form input,
+.contact-form form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary);
+    color: var(--background);
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: var(--accent);
+}
+
+
+@media (max-width: 900px) {
+    .contacts-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 90%;
+    }
+}
